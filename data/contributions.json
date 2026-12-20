@@ -1,17 +1,17 @@
 {
   "username": "anhtrantuan2708-beep",
-  "generated_at": "2026-12-19T11:59:22Z",
+  "generated_at": "2026-12-20T12:09:13Z",
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
-  "total_contributions": 892,
-  "active_days": 150,
+  "total_contributions": 874,
+  "active_days": 147,
   "avg_per_active_day": 5.9,
   "current_streak": {
-    "length": 4,
+    "length": 6,
     "start": "2026-12-15",
-    "end": "2026-12-18"
+    "end": "2026-12-20"
   },
   "longest_streak": {
     "length": 22,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 25
+      "total": 2
     },
     {
       "month": "2026-01",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 33
+      "total": 38
     }
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 3,
-      "level": 2
-    },
-    {
-      "date": "2025-12-17",
-      "count": 3,
-      "level": 2
-    },
-    {
-      "date": "2025-12-18",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 14,
-      "level": 4
-    },
     {
       "date": "2025-12-21",
       "count": 2,
@@ -1929,8 +1894,13 @@
     },
     {
       "date": "2026-12-19",
-      "count": 0,
-      "level": 0
+      "count": 3,
+      "level": 2
+    },
+    {
+      "date": "2026-12-20",
+      "count": 2,
+      "level": 1
     }
   ]
 }
